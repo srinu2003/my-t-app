@@ -1,0 +1,24 @@
+{
+  "name": "@my-t-app/auth",
+  "type": "module",
+  "exports": {
+    ".": {
+      "default": "./src/index.ts"
+    },
+    "./*": {
+      "default": "./src/*.ts"
+    }
+  },
+  "scripts": {},
+  "dependencies": {
+    "@my-t-app/db": "workspace:*",
+    "@my-t-app/env": "workspace:*",
+    "better-auth": "catalog:",
+    "dotenv": "catalog:",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@my-t-app/config": "workspace:*",
+    "typescript": "^5"
+  }
+}
